@@ -249,5 +249,7 @@ Staff: floor and reservation updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
